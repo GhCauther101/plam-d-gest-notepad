@@ -17,4 +17,4 @@ flutter run
 - Settings switch to move Notes / Saved / Settings navigation to the top or bottom
 - Material 3 theming
 
-The visual direction is inspired by neon coastal-city sunsets and retro-futurist game-poster palettes; it does not use GTA assets or branding.
+The visual direction is inspired by neon coastal-city sunsets and retro-futurist game-poster palettes;
